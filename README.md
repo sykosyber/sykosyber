@@ -27,7 +27,7 @@ Software & product engineer in the Bay Area. I build AI developer tools and inte
 
 ### Systems and research
 
-Most of this is in the [SyberLabs](https://github.com/SyberLabs) org, which I build with [Seth Carlson](https://github.com/sdcarlson). We both work across all of it.
+Most of this is in the [SyberLabs](https://github.com/SyberLabs) org.
 
 **[OmniOS](https://github.com/SyberLabs/OmniOS)**: a spatial canvas for composing data, notes and model context through typed, inspectable ports. `TypeScript`
 
